@@ -9,6 +9,7 @@
     <style>@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Anek+Bangla:wght@400;600;700&family=Hind+Siliguri:wght@400;500;600;700&display=swap');
 html{
   scroll-behavior: smooth;
 }
@@ -42,10 +43,13 @@ body{
   font-family: arial;
   letter-spacing: 1px;
   margin-top:2px;
-  font-size: 14px;
+  font-size: 12px;
 }
 nav{
   display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content:center;
   gap: 16px;
   margin-right: 12px;
 }
@@ -87,31 +91,6 @@ nav a:hover{
   border: 1px solid rgba(255,255,255,0.26);
   margin-top: 30px;
 }
-.rgb p{
-  margin-top:25px;
-  color: white;
-  font-size: 24px;
-  font-family:  Bodoni Moda;
-  text-align:center;
-  font-style: italic;
-  font-weight: 600;
-}
-.btn1{
-  border: none;
-  outline: none;
-  padding: 12px;
-  background: #E36137;
-  border-radius: 12px;
-  width: 140px;
-  color: white;
-  margin-top: 30px;
-  font-size: 19px;
-  font-weight: 600;
-  cursor: pointer;
-  text-align: center;
-  text-decoration: none;
-  font-family: poppins;
-}
 footer{
   padding: 20px;
   background: black;
@@ -120,12 +99,13 @@ footer{
   display: flex;
   flex-direction: column;
   gap: 35px;
+ 
 }
 .links{
   display:flex;
   flex-direction: column;
   gap: 3px;
-  width: 100px;
+  width: 140px;
   transition: 0.4s ease;
 }
 .links a{
@@ -141,6 +121,8 @@ footer{
 footer p{
   font-weight: 500;
   font-family: arial;
+  border-top: 1px solid rgba(255,255,255,0.37);
+  padding: 10px;
 }
 .good-side{
   margin-top: 23px;
@@ -162,10 +144,15 @@ footer p{
   font-family: poppins;
   margin-top: 20px;
   border-radius: 12px;
+  gap: 5px;
 }
 .info{
   display: flex;
   justify-content: space-between;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 25px;
+  align-items:center;
 }
 .social{
   display: flex;
@@ -189,6 +176,16 @@ footer p{
 .social a:hover{
   opacity: 1;
 }
+.bangla{
+  width:250px;
+  letter-spacing: 1px;
+  font-family: Hind Siliguri;
+  font-size: 19px;
+}
+.app{
+  width: 100%;
+  padding: 20px;
+}
 @media (max-width: 658px){
   .top{
     flex-direction: column;
@@ -204,6 +201,7 @@ footer p{
   nav{
     gap: 8px;
     margin-right: 0;
+    margin-top: 0;
   }
   nav a{
     font-size: 18px;
@@ -215,10 +213,16 @@ footer p{
   .rgb{
     height: 110vh;
   }
+  .bangla{
+    font-size: 16px;
+  }
 }
 @media (max-width: 280px){
   nav{
     gap: 2px;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
   }
   nav a{
     font-size: 11px;
@@ -242,28 +246,29 @@ footer p{
   .top h1{
     font-size: 30px;
   }
+  .bangla{
+    font-size:15px;
+  }
 }</style>
 <body>
   <header class="top">
     <div class="logo">
     <h1>BSKGS</h1>
-     <h4>Bright Sun Kinder Garden And High School</h4>
+     <h4>Bright Sun Kinder Garden And High School.</h4>
     </div>
     <nav>
       <a href="#">Home</a>
-      <a href="#">Contact</a>
-      <a href="#">Application</a>
-      <a href="#paragraph">Paragraph</a>
-      <a href="#">Dialogue</a>
+         <a href="#paragraph">Paragraph</a>
+        <a href="#com">Composition</a>
+        <a href="#app">Application</a>
+      <a href="#dai">Dialogue</a>
+      <a href="#email">Email</a>
+        <a href="https://wa.me/8801962670894?text=Hey%20Sani,%20I%20found%20an%20issue%20on%20the%20website!" target="_blank">Contact to Me</a>
     </nav>
   </header>
   <section class="intro">
     <div class="rgb">
-        <h2>OUR CLASS 2K27</h2>
-      <div class="line"></div>
-       <p>This is a webpage that will help us easily pass the English exam.</p>
-      <a href="#" class="btn1">Let's See</a>
-  </div>
+        <h2>OUR CLASS 2K27.</h2>
     </section>
   <section class="good-side" id="paragraph">
     <h2>Shortcut techniques for writing paragraphs</h2>
@@ -343,23 +348,299 @@ footer p{
     <div class="line-to">
       Topic Name<br>
 [TOPIC] has became a common incident in our everyday life. Now, It is a great and harmful problem in Bangladesh. It is one of the major problems in modern time. It is also talk of topics now a day. It is not only a common matter for our own country but also for other countries too. [TOPIC] is increasing day by day which is affecting our normal life. It is going out of control day by day. It makes problem of all. we can not think our peace and happy life for this problem. [TOPIC] cause many other problems in our country. We think man is mostly responsible for it. Though it is very tough to remove this problem totally from the society. Without removing this acute problem people can't get relief. Everybody Wants a good solution for this problem. Proper steps should be taken to prevent it as soon as possible. It is possible to remove this problem by creating public awareness. We all should work jointly against this problem. The government as well as conscious people can play a vital role in this regard. We hope that we will be able to overcome this problem in the days to come. so we should be more active to get a better solution.</div>
+     <div class="com" id="com">
+       <h2 style="margin-top: 40px;">Composition</h2>
+     <h3 style="margin-left: 25px; margin-top: 23px; font-family: arial;">i-Science Related Topics</h3>
+    <p style="margin-top: 25px;background-color: #f1f5f9;
+  padding: 10px 15px;
+  border-radius: 8px;
+  font-weight: 500;
+  color: #334155;
+  border-left: 4px solid #5E9EA4;">
+1. Internet<br>
+2. Computer<br>
+3. Mobile Phone<br>
+4. Satellite<br>
+5. Dish Antenna<br>
+6. Scientific Discoveries<br>
+7. Multimedia Projector<br>
+8. Digital Bangladesh<br>
+9. Scientific Research<br>
+10. The Science Fair<br>
+11. Smart Technology<br>
+12. Online Education<br>
+13. E-commerce<br>
+14. Smart Devices<br>
+15. The Airplane<br>
+16. The Camera<br>
+17. Renewable Energy<br>
+18. Artificial Intelligence<br>
+19. Cellular Phone<br>
+20. Online Banking<br>
+21. Electricity<br>
+22. E-mail<br>
+23. Robotics<br>
+24. Rocket<br>
+25. Radio<br>
+26. Facebook<br>
+27. Youtube<br>
+28. Social Media<br>
+29. Cyber Security<br>
+30. Medical Science
+    </p>
+    <div class="line-to">
+      Topic Name<br>
+INTRODUCTION:<br>
+
+We live in the age of science. Modern life is fully dependent on science. Our modern civilization is the reflection of (Topic Name). It is a great blessing for mankind. We see many wonders of science around us. (Topic Name) has made our life easy, fast and comfortable. It is very useful to us. Now, we cannot think of our daily life without (Topic Name).<br>
+
+DESCRIPTION:<br>
+
+(Topic Name) is one of the greatest wonders of modern science. It is a powerful tool of communication and information. It helps to connect people from different parts of the world. It is used in homes, schools, offices and even in rural areas. It brings the world closer and helps us stay connected.<br>
+
+MERITS & DEMERITS:<br>
+
+The importance of (Topic Name) is beyond description. We can know about world events fast using it. It has made the world smaller. Though (Topic Name) has many merits, it has some demerits too. Sometimes students get addicted to it and waste their valuable time. It may harm their studies. So, we must use it wisely.<br>
+
+CONCLUSION:<br>
+
+In conclusion, (Topic Name) is one of the most amazing inventions of science. It plays a great role in our personal and social life. If we used it wisely, it can be a blessing for our life. So, we should use it properly.</div>
+     <h3 style="margin-left: 25px; margin-top: 23px; font-family: arial;">ii-Good Side / Virtue Related Topics</h3>
+    <p style="margin-top: 25px;background-color: #f1f5f9;
+  padding: 10px 15px;
+  border-radius: 8px;
+  font-weight: 500;
+  color: #334155;
+  border-left: 4px solid #5E9EA4;">
+1. Value of time<br>
+2. Discipline<br>
+3. Education<br>
+4. Honesty<br>
+5. Ambition<br>
+6. Politeness<br>
+7. Labor<br>
+8. Friendship<br>
+9. Courtesy<br>
+10. Talent<br>
+11. Truthfulness<br>
+12. Punctuality<br>
+13. Good manner<br>
+14. Character<br>
+15. Patriotism<br>
+16. Obedience<br>
+17. Kindness<br>
+18. Charity<br>
+19. Optimism<br>
+20. Gratitude<br>
+21. Respect<br>
+22. Tolerance<br>
+23. Modesty<br>
+24. Integrity<br>
+25. Perseverance<br>
+26. Responsibility<br>
+27. Personality<br>
+28. Dignity<br>
+29. Dutifulness<br>
+30. Diligence<br>
+     </p>
+    <div class="line-to">
+      Topic Name<br>
+INTRODUCTION:<br>
+
+Everybody wants to be successful in life. This success depends a lot on (Topic Name). It is a great virtue. It brings prosperity and peace to life. It is the key to success.<br>
+
+SIGNIFICANCE & STUDENT LIFE:<br>
+
+The importance of (Topic Name) cannot be described enough. It is very essential in every part of life. Without it, a person feels unhappy. Student life is the best time to develop good qualities, and (Topic Name) is one of the most important. It helps students become responsible and successful.<br>
+
+SUFFERINGS WITHOUT THIS VIRTUE:<br>
+
+A person who does not have (Topic Name) suffers a lot. His life is full of problems. He always lags behind. People do not love or respect him. On the other hand, if someone has this virtue, he is loved and respected by all.<br>
+
+CONCLUSION:<br>
+
+In conclusion, the secret of success in life lies in developing (Topic Name). Without this quality, life becomes difficult and full of sadness. So, we should all develop this virtue to be successful and live a great life.</div>
+     <h3 style="margin-left: 25px; margin-top: 23px; font-family: arial;">iii-Bad Side / Problem Related Topics</h3>
+    <p style="margin-top: 25px;background-color: #f1f5f9;
+  padding: 10px 15px;
+  border-radius: 8px;
+  font-weight: 500;
+  color: #334155;
+  border-left: 4px solid #5E9EA4;">
+1. Traffic jam<br>
+2. Road accident<br>
+3. Price Hike<br>
+4. Load Shedding<br>
+5. Climate change<br>
+6. Environment Pollution<br>
+7. Water pollution<br>
+8. Arsenic pollution<br>
+9. Air / Soil pollution<br>
+10. Population problem<br>
+11. Terrorism<br>
+12. Deforestation<br>
+13. Copying in the Exam<br>
+14. Acid Throwing<br>
+15. Brain Drain<br>
+16. Green house effect<br>
+17. Campus violence<br>
+18. Black marketing<br>
+19. Food Adulteration<br>
+20. Drug Addiction<br>
+21. Illiteracy<br>
+22. Sound pollution<br>
+23. Child Labour<br>
+24. Eve Teasing<br>
+25. Corruption<br>
+26. Smoking<br>
+27. Dengue<br>
+28. Dowry System<br>
+29. Global Warming<br>
+30. Gender Discrimination<br>
+    </p>
+    <div class="line-to">
+      Topic Name<br>
+INTRODUCTION & PRESENT CONDITION:<br>
+
+Bangladesh has many problems. Among them, (Topic name) is one of the biggest problems in our country. Today it is a serious problem and a burning question. Because of this problem, people cannot live a peaceful life. It is destroying the peace and progress of our country.<br>
+
+CAUSES OF THE PROBLEM:<br>
+
+There are many causes of (Topic name). Firstly, many people are still uneducated and unaware. Secondly, the government often fails to take proper steps at the right time. Finally, as a developing country, economic and political instability makes the problem worse.<br>
+
+SOLUTION TO THE PROBLEM:<br>
+
+But (Topic name) is not impossible to solve. If we all try our best, we can overcome it. The government and the public must work together. We need proper education, awareness, and unity to solve the problem.<br>
+
+CONCLUSION:<br>
+
+In conclusion, (Topic name) is a big problem, but it can be solved. Every responsible citizen should help. We must take action quickly. Only then we can build a better, peaceful, and developed Bangladesh.</div>
+    </div>
   </section>
+    <section class="app" id="app">
+      <h2 style="margin-top: 40px;text-align:center;font-weight: 600;font-family: poppins;">Application</h2>
+      <h3 style="font-family:Hind Siliguri; text-align:center; font-size: 24px; letter-spacing: 2px;">  ১টি শিখলেই যথেষ্ট</h3>
+      <div class="line-to">
+        Date: ../../....<br>
+<br>
+The (Principal/Chairman)<br>
+X School/ X College/village.<br>
+<br>
+Subject: An application for .... (Topic)....<br>
+<br>
+Sir,<br>
+<br>
+We beg respectfully to state that we are the (students/ people) of your (school/ college/ village). You know (Topic) is very essential for our (student) life. But it is sorry to say that there is no availability of it in our (locality/school/college). We have been suffering a lot for want of it. So, we badly need of it.<br>
+<br>
+We therefore pray and hope that you would be kind enough to grant our prayer and oblige there by.<br>
+<br>
+Yours faithfully,<br>
+The (student of your school/ college/ people of your village)<br>
+........................<br>
+      </div>
+      <div id="dai">
+      <h2 style="margin-top: 40px;text-align:center;font-weight: 600;font-family: poppins;">Dialogue</h2>
+      <h3 style="font-family:Hind Siliguri;  font-size: 24px; letter-spacing: 2px; margin-top: 20px;">  Good Side Dialogue এর নিয়ম:</h3>
+      <div class="line-to">
+        A dialogue between two friends (নাম) and (বন্ধুর নাম) about (প্রশ্নের বিষয়) is given below:<br>
+<br>
+Mina : Hello! Good morning, Tina.<br>
+Tina : Good morning. How are you?<br>
+Mina : I am fine and you?<br>
+Tina : I am also fine.<br>
+Mina : What are you doing?<br>
+Tina : I am thinking about (প্রশ্নের বিষয়).<br>
+Mina : Would you tell me about it?<br>
+Tina : Sure. The importance of (বিষয়) is so much that cannot be expressed in words. It is the most essential thing and it is necessary in every step in our life.<br>
+Mina : Really?<br>
+Tina : Yea. Everybody should know about the importance of (বিষয়). No man can shine in life without it.<br>
+Mina : Thank you very much for your information.<br>
+Tina : You are most welcome.<br>
+      </div>
+        <h3 style="font-family:Hind Siliguri;  font-size: 24px; letter-spacing: 2px; margin-top: 20px;">  Bad Side Dialogue এর নিয়ম:</h3>
+          <p style="margin-top: 25px;background-color: #f1f5f9;
+  padding: 10px 15px;
+  border-radius: 8px;
+  font-weight: 500;
+  color: #334155;
+  border-left: 4px solid #5E9EA4;
+  font-family: poppins;">
+    1. Smoking<br>
+2. Drug Addiction<br>
+3. Mobile Phone<br>
+4. Internet<br>
+5. Social Media<br>
+6. Deforestation<br>
+7. Environmental Pollution<br>
+8. Food Adulteration<br>
+9. Child Labour<br>
+10. Early Marriage<br>
+11. Dowry System<br>
+12. Road Accidents<br>
+13. Traffic Jam<br>
+14. Illiteracy<br>
+  </p>
+      <div class="line-to">
+        A dialogue between [ব্যক্তি-১-এর নাম] and [ব্যক্তি-২-এর নাম] about the bad effects of [বিষয় এর নাম] is given below:<br>
+<br>
+Myself : Good morning. How are you?<br>
+Mr. Zahid : Good morning. I'm fine and you?<br>
+Myself : I'm also fine. Are you busy now?<br>
+Mr. Zahid : No, why?<br>
+Myself : I want to talk with you about a serious matter.<br>
+Mr. Zahid : Obviously. I am always ready to tell you whatever you wish to know.<br>
+Myself : Can you tell me about [বিষয় এর নাম]?<br>
+Mr. Zahid : Certainly. [বিষয় এর নাম] is a serious problem in our society. It has many harmful effects on our individual and social life. It is very harmful to us and creates many problems in our daily life. It affects our [যে বিষয়/ক্ষেত্রে ক্ষতি করে--যেমন: health, education, environment, society] in different ways.<br>
+Myself : What are the bad effects of [বিষয় এর নাম]?<br>
+Mr. Zahid : There are many bad effects of [বিষয় এর নাম]. Firstly, it causes [ক্ষতিকর দিক-১]. Secondly, it leads to [ক্ষতিকর দিক-২]. Besides, it causes [ক্ষতিকর দিক-৩]. Moreover, [ক্ষতিকর দিক-৪]. As a result, people suffer greatly and our normal life is disturbed.<br>
+Myself : That is really alarming. What should we do to get rid of this problem?<br>
+Mr. Zahid : We should take proper steps to solve this problem. First of all, we should create public awareness about its harmful effects. The government should take [সরকারের করণীয়]. At the same time, [শিক্ষাপ্রতিষ্ঠান/সাধারণ মানুষের করণীয়]. We should also [আরেকটি সমাধান].<br>
+Myself : You are absolutely right. If we become conscious and take proper steps, we can reduce this problem.<br>
+Mr. Zahid : Exactly. Public awareness and united efforts can help us get rid of this problem.<br>
+Myself : Thank you very much. I have learned many things from you.<br>
+Mr. Zahid : Welcome. I have to go now. Good bye.<br>
+Myself : Good bye.<br>
+      </div>
+        <div id="email">
+          <h3 style="font-family:Hind Siliguri;  font-size: 24px; text-align: center; margin-top: 20px;">  Email এর নিয়ম:</h3>
+      <div class="line-to">
+        <h2>Email লেখার নিয়ম:</h2><br>
+<br>
+From: (নিজের নাম ছোট হাতের)1935@@gmail.com.<br>
+To : (বন্ধুর নাম ছোট হাতের)5834@@gmail.com.<br>
+Sent : (আজকের তারিখ)<br>
+Subject: An email about (প্রশ্নের বিষয়)<br>
+<br>
+Dear (বন্ধুর নাম),<br>
+<br>
+At first take my love. I hope you are well. I am also fine. I got your email yesterday. You wanted to know about (প্রশ্নের বিষয়). Now I am writing you about it.<br>
+<br>
+(প্রশ্নের বিষয় সম্পর্কে ৪-৫ বাক্য লেখো)<br>
+<br>
+No more today. With best regards to your parents.<br>
+Take care of yourself.<br>
+Your loving friend<br>
+(নিজের নাম)<br>
+          </div>
+      </div>
+      </div>
+    </section>
   <footer>
     <div class="info">
     <div class="links">
-      <h5>Quick Links</h5>
+      <h5>NavBar</h5>
       <a href="#">Home</a>
-      <a href="#">Contact</a>
-      <a href="#">Application</a>
+       <a href="https://wa.me/8801962670894?text=Hey%20Sani,%20I%20found%20an%20issue%20on%20the%20website!" target="_blank">Contact to Me</a>
+      <a href="#app">Application</a>
       <a href="#paragraph">Paragraph</a>
-      <a href="#">Dialogue</a>
+      <a href="#dai">Dialogue</a>
+      <a href="#com">Composition</a>
+      <a href="#email">Email</a>
     </div>
-     <div class="social">
-       <h5>Social</h5>
-      <a href="https://www.facebook.com/BrightSunKinderGartenSchool" target="_blank">Facebook</a>
-       <a href="#">WhatsApp</a>
+      <div class="bangla">
+        কোন যদি সমস্যা হই বা কিছু এখানে না থাকে Contact to Me তে টিব দিলে আমাকে মেসেজ দিতে পারবা তো সমস্যা হলে মেসেজ দিতে পারবে..! 
+      </div>
     </div>
-    </div>
-    <p style="text-align:center;">&copy; This site is free for all students</p>
+    <p style="text-align:center;">&copy; This site is Free to all Student</p>
 </body>
 </html>
