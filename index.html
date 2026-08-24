@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BSKGS</title>
+</head>
+    <style>@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&display=swap');
+html{
+  scroll-behavior: smooth;
+}
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body{
+  min-height: 100vh;
+}
+.top{
+  background: #5E9EA4;
+  display: flex;
+  justify-content: space-between;
+  align-items:center;
+  padding: 10px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+}
+.top h1{
+  color: white;
+  font-family: Caveat;
+  margin-left: 0;
+  font-size: 35px;
+}
+.top h4{
+  font-family: arial;
+  letter-spacing: 1px;
+  margin-top:2px;
+  font-size: 14px;
+}
+nav{
+  display: flex;
+  gap: 16px;
+  margin-right: 12px;
+}
+nav a{
+  text-decoration: none;
+  color: white;
+  font-size: 19px;
+  font-family: sans-serif;
+  opacity: 1;
+  transition: 0.3s ease;
+  font-weight: 600;
+}
+nav a:hover{
+  color: black;
+}
+.intro{
+ background: url('https://scontent.fcgp3-1.fna.fbcdn.net/v/t39.30808-6/332167477_927899538233940_7008048158483740351_n.jpg?stp=dst-jpg_tt6&cstp=mx2048x1153&ctp=s2048x1153&_nc_cat=100&ccb=1-7&_nc_sid=6ee11a&_nc_eui2=AeF34_EV4nULoLTmAaE3cjAZlYz6E_MgucuVjPoT8yC5y3KAS5AbqVQ1PDy-QCdX0Qrnc_plL8jR7fAklCBZx3Dv&_nc_ohc=s2PZzLP1psIQ7kNvwHjMxz4&_nc_oc=AdrG1_gQ0rmnXDN0vRuUl14nf0PJbMRh7EbwKpVN4ey6hCXpNIZMS5KKg9eT9WiR4ME&_nc_zt=23&_nc_ht=scontent.fcgp3-1.fna&_nc_gid=QpIxjOhGHwbRIaS1IMfxjw&_nc_ss=7b2a8&oh=00_AQG6qusOP7TgyTsPb1mY5SlpwvauGpFxa6HJU-uWS_qV8w&oe=6A91CA90');
+  height: 80vh;
+  background-position:center;
+  margin-top: 30px;
+}
+.rgb{
+  background: rgba(0,0,0,0.77);
+  height: 80vh;
+ display: flex;
+ flex-direction:column;
+  justify-content:center;
+  align-items: center;
+}
+.rgb h2{
+  text-align: center;
+  font-size: 72px;
+  color: white;
+  font-family: poppins;
+  margin-top: 55px;
+}
+.line{
+  width: 220px;
+  border: 1px solid rgba(255,255,255,0.26);
+  margin-top: 30px;
+}
+.rgb p{
+  margin-top:25px;
+  color: white;
+  font-size: 24px;
+  font-family:  Bodoni Moda;
+  text-align:center;
+  font-style: italic;
+  font-weight: 600;
+}
+.btn1{
+  border: none;
+  outline: none;
+  padding: 12px;
+  background: #E36137;
+  border-radius: 12px;
+  width: 140px;
+  color: white;
+  margin-top: 30px;
+  font-size: 19px;
+  font-weight: 600;
+  cursor: pointer;
+  text-align: center;
+  text-decoration: none;
+  font-family: poppins;
+}
+footer{
+  padding: 20px;
+  background: black;
+  color: white;
+  margin-top:70px;
+  display: flex;
+  flex-direction: column;
+  gap: 35px;
+}
+.links{
+  display:flex;
+  flex-direction: column;
+  gap: 3px;
+  width: 80px;
+  transition: 0.4s ease;
+}
+.links a{
+  text-decoration: none;
+  opacity: 0.7;
+  font-size: 19px;
+  font-family: poppins;
+  color: white;
+}
+.links a:hover{
+  opacity: 1;
+}
+footer p{
+  font-weight: 500;
+  font-family: arial;
+}
+.good-side{
+  margin-top: 23px;
+  padding: 15px;
+}
+.good-side h2{
+  font-size: 36px;
+  font-family: poppins;
+  text-align: center;
+}
+.good-side p{
+  font-family: poppins;
+}
+.line-to{
+  width: 100%;
+  padding: 15px;
+  border: 1px solid #000000;
+  font-size: 17px;
+  font-family: poppins;
+  margin-top: 20px;
+  border-radius: 12px;
+}
+@media (max-width: 558px){
+  .top{
+    flex-direction: column;
+    gap: 30px;
+  }
+  .logo{
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    margin-top: 8px;
+  }
+  nav{
+    gap: 8px;
+    margin-right: 0;
+  }
+  nav a{
+    font-size: 18px;
+  }
+  .intro{
+    margin-top: 150px;
+    height: 110vh;
+  }
+  .rgb{
+    height: 110vh;
+  }
+}
+</style>
+<body>
+  <header class="top">
+    <div class="logo">
+    <h1>BSKGS</h1>
+     <h4>Bright Sun Kinder Garden And High School</h4>
+    </div>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Contact</a>
+      <a href="#">Application</a>
+      <a href="#paragraph">Paragraph</a>
+      <a href="#">Dialogue</a>
+    </nav>
+  </header>
+  <section class="intro">
+    <div class="rgb">
+        <h2>OUR CLASS 2K27</h2>
+      <div class="line"></div>
+       <p>This is a webpage that will help us easily pass the English exam.</p>
+      <a href="#" class="btn1">Let's See</a>
+  </div>
+    </section>
+  <section class="good-side" id="paragraph">
+    <h2>Shortcut techniques for writing paragraphs</h2>
+    <h3 style="margin-left: 25px; margin-top: 23px; font-family: arial;">i-Good Side Paragraph</h3>
+    <p style="margin-top: 25px;background-color: #f1f5f9;
+  padding: 10px 15px;
+  border-radius: 8px;
+  font-weight: 500;
+  color: #334155;
+  border-left: 4px solid #5E9EA4;">
+1.Brevity<br>  
+2.Honesty<br>  
+3.Value of time<br>   
+4.Hopefulness<br>  
+5.Ambition<br>  
+6.Politeness<br>  
+7.Discipline<br>  
+8.Education<br>  
+9.Labor<br>  
+10.Friendship<br>    
+11.Truthfulness<br>  
+12.Punctuality<br>  
+13.Good manner<br>  
+14.Character<br>  
+15.Patriotism<br>  
+16.Faithfulness<br>  
+17.Obedience<br>  
+18.Kindness<br>  
+19.Humanity<br>  
+20.Charity<br>  
+21.Courtesy<br>  
+22.Popularity<br>  
+23.Talent<br>  
+24.Humanity<br>  
+    </p>
+    <div class="line-to">
+      Topic Name<br>
+[TOPIC] is the most valuable and powerful element of our success in life. It enhances our self-confidence and strengthens our journey. If we want to achieve our goals, we must develop this quality. It is essential for mental capability and personal growth. [TOPIC] can bring great rewards to human life. It plays a crucial role in maintaining the existence of humanity. Without [TOPIC], no one can accomplish anything great and remarkable. The absence of it can lead a person to lose their dignity and status in life. Many of the greatest personalities in history have achieved success through it. [TOPIC] is a unique form of wisdom that no training can teach. It expands our vision and broadens our perspective on life. Therefore, we must cultivate this quality at any cost. It helps us build a strong and successful life. [TOPIC] is necessary for the progress of individuals, society, and the nation. Those who possess this quality move forward with confidence and determination. Hence, we should all strive to acquire and nurture this invaluable trait to achieve success and fulfillment.</div>
+     <h3 style="margin-left: 25px; margin-top: 23px; font-family: arial;">ii-bad Side Paragraph</h3>
+    <p style="margin-top: 25px;background-color: #f1f5f9;
+  padding: 10px 15px;
+  border-radius: 8px;
+  font-weight: 500;
+  color: #334155;
+  border-left: 4px solid #5E9EA4;">
+1.Load Shedding<br>
+2.Traffic Jam<br>
+3.Air Pollution<br>
+4.Environment Pollution<br>
+5.Water Pollution<br>
+6.Arsenic Pollution<br>
+7.Terrorism<br>
+8.Population Problem<br>
+9.Copying in the Examination<br>
+10.Acid Throwing<br>
+11.Deforestation<br>
+12.Drug Addiction<br>
+13.Climate change<br>
+14.Road accident<br>
+15.Price Hike<br>
+15.Food Adulteration<br>
+16.Global Warming<br>
+17.Dowry System<br>
+18.Premature Marriage<br>
+19.Dengue<br>
+20.Smoking<br>
+21.Corruption<br>
+22.Bribery<br>
+23.Hartal Day<br>
+24.Eve Teasing<br>
+25.Superstition<br>
+26.Child Labor<br>
+27.Soil pollution<br>
+28.Sound pollution<br>
+29.Illiteracy 
+    </p>
+    <div class="line-to">
+      Topic Name<br>
+[TOPIC] has became a common incident in our everyday life. Now, It is a great and harmful problem in Bangladesh. It is one of the major problems in modern time. It is also talk of topics now a day. It is not only a common matter for our own country but also for other countries too. [TOPIC] is increasing day by day which is affecting our normal life. It is going out of control day by day. It makes problem of all. we can not think our peace and happy life for this problem. [TOPIC] cause many other problems in our country. We think man is mostly responsible for it. Though it is very tough to remove this problem totally from the society. Without removing this acute problem people can't get relief. Everybody Wants a good solution for this problem. Proper steps should be taken to prevent it as soon as possible. It is possible to remove this problem by creating public awareness. We all should work jointly against this problem. The government as well as conscious people can play a vital role in this regard. We hope that we will be able to overcome this problem in the days to come. so we should be more active to get a better solution.</div>
+  </section>
+  <footer>
+    <div class="links">
+      <a href="#">Home</a>
+      <a href="#">Contact</a>
+      <a href="#">Application</a>
+      <a href="#paragraph">Paragraph</a>
+      <a href="#">Dialogue</a>
+    </div>
+    <p style="text-align:center;">&copy; This is sight Free to all Student</p>
+</body>
+</html>
