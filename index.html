@@ -125,7 +125,7 @@ footer{
   display:flex;
   flex-direction: column;
   gap: 3px;
-  width: 80px;
+  width: 100px;
   transition: 0.4s ease;
 }
 .links a{
@@ -163,7 +163,33 @@ footer p{
   margin-top: 20px;
   border-radius: 12px;
 }
-@media (max-width: 558px){
+.info{
+  display: flex;
+  justify-content: space-between;
+}
+.social{
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.links h5{
+  font-size: 23px;
+  font-family: poppins;
+}
+.social h5{
+  font-size: 23px;
+  font-family: poppins;
+}
+.social a{
+  color: white;
+  opacity: 0.8;
+  text-decoration: none;
+  font-family: poppins;
+}
+.social a:hover{
+  opacity: 1;
+}
+@media (max-width: 658px){
   .top{
     flex-direction: column;
     gap: 30px;
@@ -190,7 +216,33 @@ footer p{
     height: 110vh;
   }
 }
-</style>
+@media (max-width: 280px){
+  nav{
+    gap: 2px;
+  }
+  nav a{
+    font-size: 11px;
+  }
+  .intro{
+    height: 120vh;
+  }
+  .rgb{
+    height: 120vh;
+  }
+  .rgb h2{
+    font-size: 55px;
+  }
+  .line{
+    margin-top: 20px;
+  }
+  .logo{
+    display: flex;
+    flex-direction: row;
+  }
+  .top h1{
+    font-size: 30px;
+  }
+}</style>
 <body>
   <header class="top">
     <div class="logo">
@@ -293,12 +345,20 @@ footer p{
 [TOPIC] has became a common incident in our everyday life. Now, It is a great and harmful problem in Bangladesh. It is one of the major problems in modern time. It is also talk of topics now a day. It is not only a common matter for our own country but also for other countries too. [TOPIC] is increasing day by day which is affecting our normal life. It is going out of control day by day. It makes problem of all. we can not think our peace and happy life for this problem. [TOPIC] cause many other problems in our country. We think man is mostly responsible for it. Though it is very tough to remove this problem totally from the society. Without removing this acute problem people can't get relief. Everybody Wants a good solution for this problem. Proper steps should be taken to prevent it as soon as possible. It is possible to remove this problem by creating public awareness. We all should work jointly against this problem. The government as well as conscious people can play a vital role in this regard. We hope that we will be able to overcome this problem in the days to come. so we should be more active to get a better solution.</div>
   </section>
   <footer>
+    <div class="info">
     <div class="links">
+      <h5>Nav Var</h5>
       <a href="#">Home</a>
       <a href="#">Contact</a>
       <a href="#">Application</a>
       <a href="#paragraph">Paragraph</a>
       <a href="#">Dialogue</a>
+    </div>
+     <div class="social">
+       <h5>Social</h5>
+      <a href="https://www.facebook.com/BrightSunKinderGartenSchool" target="_blank">Facebook</a>
+       <a href="#">WhatsApp</a>
+    </div>
     </div>
     <p style="text-align:center;">&copy; This is sight Free to all Student</p>
 </body>
