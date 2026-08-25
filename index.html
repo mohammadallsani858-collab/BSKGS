@@ -10,23 +10,27 @@
 @import url('https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Anek+Bangla:wght@400;600;700&family=Hind+Siliguri:wght@400;500;600;700&display=swap');
-html{
+
+html {
   scroll-behavior: smooth;
 }
-*{
+
+* {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
 }
-body{
+
+body {
   min-height: 100vh;
   overflow-x: hidden;
 }
-.top{
+
+.top {
   background: #5E9EA4;
   display: flex;
   justify-content: space-between;
-  align-items:center;
+  align-items: center;
   padding: 10px;
   position: fixed;
   top: 0;
@@ -34,110 +38,130 @@ body{
   width: 100%;
   z-index: 1000;
 }
-.top h1{
+
+.top h1 {
   color: white;
   font-family: Caveat;
   margin-left: 0;
   font-size: 35px;
 }
-.top h4{
+
+.top h4 {
   font-family: arial;
   letter-spacing: 1px;
-  margin-top:2px;
+  margin-top: 2px;
   font-size: 12px;
 }
-nav{
+
+nav {
   display: flex;
   flex-direction: row;
   flex-wrap: wrap;
-  justify-content:center;
-  gap: 16px;
-  margin-right: 12px;
+  justify-content: center;
+  gap: 13px;
+  margin-right: 12px; 
+  position: relative;
 }
-nav a{
+
+nav a {
   text-decoration: none;
   color: white;
-  font-size: 19px;
+  font-size: 17px;
   font-family: sans-serif;
   opacity: 1;
   transition: 0.3s ease;
   font-weight: 600;
 }
-nav a:hover{
+
+nav a:hover {
   color: black;
+  text-decoration: underline;
+  text-underline-offset: 3px;
 }
-.intro{
- background: url('https://scontent.fcgp3-1.fna.fbcdn.net/v/t39.30808-6/332167477_927899538233940_7008048158483740351_n.jpg?stp=dst-jpg_tt6&cstp=mx2048x1153&ctp=s2048x1153&_nc_cat=100&ccb=1-7&_nc_sid=6ee11a&_nc_eui2=AeF34_EV4nULoLTmAaE3cjAZlYz6E_MgucuVjPoT8yC5y3KAS5AbqVQ1PDy-QCdX0Qrnc_plL8jR7fAklCBZx3Dv&_nc_ohc=s2PZzLP1psIQ7kNvwHjMxz4&_nc_oc=AdrG1_gQ0rmnXDN0vRuUl14nf0PJbMRh7EbwKpVN4ey6hCXpNIZMS5KKg9eT9WiR4ME&_nc_zt=23&_nc_ht=scontent.fcgp3-1.fna&_nc_gid=QpIxjOhGHwbRIaS1IMfxjw&_nc_ss=7b2a8&oh=00_AQG6qusOP7TgyTsPb1mY5SlpwvauGpFxa6HJU-uWS_qV8w&oe=6A91CA90');
+
+/* 🟢 Intro Section (Light & Dark Common height) */
+.intro {
+  background: url('https://scontent.fcgp3-1.fna.fbcdn.net/v/t39.30808-6/332167477_927899538233940_7008048158483740351_n.jpg?stp=dst-jpg_tt6&cstp=mx2048x1153&ctp=s2048x1153&_nc_cat=100&ccb=1-7&_nc_sid=6ee11a&_nc_eui2=AeF34_EV4nULoLTmAaE3cjAZlYz6E_MgucuVjPoT8yC5y3KAS5AbqVQ1PDy-QCdX0Qrnc_plL8jR7fAklCBZx3Dv&_nc_ohc=s2PZzLP1psIQ7kNvwHjMxz4&_nc_oc=AdrG1_gQ0rmnXDN0vRuUl14nf0PJbMRh7EbwKpVN4ey6hCXpNIZMS5KKg9eT9WiR4ME&_nc_zt=23&_nc_ht=scontent.fcgp3-1.fna&_nc_gid=QpIxjOhGHwbRIaS1IMfxjw&_nc_ss=7b2a8&oh=00_AQG6qusOP7TgyTsPb1mY5SlpwvauGpFxa6HJU-uWS_qV8w&oe=6A91CA90');
   height: 80vh;
-  background-position:center;
-  margin-top: 30px;
+  background-position: center;
+  background-size: cover;
+  margin-top: 70px; /* ফিক্সড হেডারের জন্য নির্দিষ্ট টপ মার্জিন */
 }
-.rgb{
-  background: rgba(0,0,0,0.77);
-  height: 80vh;
- display: flex;
- flex-direction:column;
-  justify-content:center;
+
+.rgb {
+  background: rgba(0, 0, 0, 0.77);
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
   align-items: center;
 }
-.rgb h2{
+
+.rgb h2 {
   text-align: center;
   font-size: 72px;
   color: white;
   font-family: poppins;
-  margin-top: 55px;
 }
-.line{
+
+.line {
   width: 220px;
-  border: 1px solid rgba(255,255,255,0.26);
+  border: 1px solid rgba(255, 255, 255, 0.26);
   margin-top: 30px;
 }
-footer{
+
+footer {
   padding: 20px;
   background: black;
   color: white;
-  margin-top:70px;
+  margin-top: 70px;
   display: flex;
   flex-direction: column;
   gap: 35px;
- 
 }
-.links{
-  display:flex;
+
+.links {
+  display: flex;
   flex-direction: column;
   gap: 3px;
   width: 140px;
   transition: 0.4s ease;
 }
-.links a{
+
+.links a {
   text-decoration: none;
   opacity: 0.7;
   font-size: 19px;
   font-family: poppins;
   color: white;
 }
-.links a:hover{
+
+.links a:hover {
   opacity: 1;
 }
-footer p{
+
+footer p {
   font-weight: 500;
   font-family: arial;
-  border-top: 1px solid rgba(255,255,255,0.37);
+  border-top: 1px solid rgba(255, 255, 255, 0.37);
   padding: 10px;
 }
-.good-side{
-  margin-top: 23px;
+
+.good-side {
   padding: 15px;
 }
-.good-side h2{
+
+.good-side h2 {
   font-size: 36px;
   font-family: poppins;
   text-align: center;
 }
-.good-side p{
+
+.good-side p {
   font-family: poppins;
 }
-.line-to{
+
+.line-to {
   width: 100%;
   padding: 15px;
   border: 1px solid #000000;
@@ -147,109 +171,151 @@ footer p{
   border-radius: 12px;
   gap: 5px;
 }
-.info{
+
+.info {
   display: flex;
   justify-content: space-between;
   flex-direction: row;
   flex-wrap: wrap;
   gap: 25px;
-  align-items:center;
+  align-items: center;
 }
-.social{
+
+.social {
   display: flex;
   flex-direction: column;
   gap: 8px;
 }
-.links h5{
+
+.links h5, .social h5 {
   font-size: 23px;
   font-family: poppins;
 }
-.social h5{
-  font-size: 23px;
-  font-family: poppins;
-}
-.social a{
+
+.social a {
   color: white;
   opacity: 0.8;
   text-decoration: none;
   font-family: poppins;
 }
-.social a:hover{
+
+.social a:hover {
   opacity: 1;
 }
-.bangla{
-  width:250px;
+
+.bangla {
+  width: 250px;
   letter-spacing: 1px;
   font-family: Hind Siliguri;
   font-size: 19px;
 }
-.app{
+
+.app {
   width: 100%;
   padding: 20px;
 }
-@media (max-width: 658px){
-  .top{
+
+#toggle {
+  background: rgba(255, 255, 255, 0.27);
+  padding: 8px;
+  border-radius: 6px;
+  outline: none;
+  cursor: pointer;
+  color: #ffffff;
+  font-weight: 600;
+  border: 1px solid #ffffff;
+  font-size: 14px;
+  margin-left: 14px;
+  transition: all 0.3s ease;
+}
+
+#toggle:hover {
+  background: #ffffff;
+  color: #5E9EA4;
+}
+
+/* 🌙 🌙 Dark Mode Section (Clean & Fixed) 🌙 🌙 */
+body.dark-mode {
+  background-color: #121212 !important;
+  color: #e0e0e0 !important;
+}
+
+body.dark-mode section {
+  background: #1e1e1e !important;
+  color: #ffffff;
+}
+
+/* ডার্ক মোডে আলাদা কোনো হাইট ওভাররাইড হবে না */
+body.dark-mode .intro {
+  background: url('https://scontent.fcgp3-1.fna.fbcdn.net/v/t39.30808-6/332167477_927899538233940_7008048158483740351_n.jpg?stp=dst-jpg_tt6&cstp=mx2048x1153&ctp=s2048x1153&_nc_cat=100&ccb=1-7&_nc_sid=6ee11a&_nc_eui2=AeF34_EV4nULoLTmAaE3cjAZlYz6E_MgucuVjPoT8yC5y3KAS5AbqVQ1PDy-QCdX0Qrnc_plL8jR7fAklCBZx3Dv&_nc_ohc=s2PZzLP1psIQ7kNvwHjMxz4&_nc_oc=AdrG1_gQ0rmnXDN0vRuUl14nf0PJbMRh7EbwKpVN4ey6hCXpNIZMS5KKg9eT9WiR4ME&_nc_zt=23&_nc_ht=scontent.fcgp3-1.fna&_nc_gid=QpIxjOhGHwbRIaS1IMfxjw&_nc_ss=7b2a8&oh=00_AQG6qusOP7TgyTsPb1mY5SlpwvauGpFxa6HJU-uWS_qV8w&oe=6A91CA90') center/cover no-repeat !important;
+}
+
+body.dark-mode .line-to {
+  border: 1px solid #ffffff;
+}
+
+/* 📱 Responsive Queries 📱 */
+@media (max-width: 658px) {
+  .top {
     flex-direction: column;
-    gap: 30px;
+    gap: 10px;
+    padding: 10px;
   }
-  .logo{
+  .logo {
     text-align: center;
     display: flex;
     flex-direction: column;
     gap: 9px;
-    margin-top: 8px;
   }
-  nav{
+  nav {
     gap: 8px;
     margin-right: 0;
-    margin-top: 0;
   }
-  nav a{
-    font-size: 18px;
+  nav a {
+    font-size: 16px;
   }
-  .intro{
-    margin-top: 150px;
-    height: 110vh;
+  .intro, body.dark-mode .intro {
+    margin-top: 170px !important; /* হেডার ৩ লাইনে গেলে সে অনুযায়ী অটো অ্যাডজাস্ট */
+    height: 60vh !important;
   }
-  .rgb{
-    height: 110vh;
-  }
-  .bangla{
+  .bangla {
     font-size: 16px;
   }
 }
-@media (max-width: 280px){
-  nav{
-    gap: 8px 15px;
-    display: flex;
-    flex-direction: row;
-    flex-wrap: wrap;
+
+@media (max-width: 400px) {
+  .intro, body.dark-mode .intro {
+    margin-top: 190px !important;
+    height: 45vh !important;
   }
- nav a{
-    font-size: 14px;
-    white-space: nowwrap;
- }
-  .intro{
-    height: 120vh;
+  .rgb h2 {
+    font-size: 40px;
   }
-  .rgb{
-    height: 120vh;
+}
+@media (max-width: 300px){
+  .intro, body.dark-mode .intro {
+    height: 40vh !important;
+    margin-top: 230px !important;
   }
-  .rgb h2{
-    font-size: 55px;
+}
+
+@media (max-width: 280px) {
+  .top h1 {
+    font-size: 20px;
   }
-  .line{
-    margin-top: 20px;
+  nav {
+    gap: 8px 12px;
   }
-  .logo{
-    display: flex;
-    flex-direction: row;
+  nav a {
+    font-size: 12px;
+    white-space: nowrap; /* স্পেলিং ঠিক করা হয়েছে */
   }
-  .top h1{
+  .intro, body.dark-mode .intro {
+    height: 40vh !important;
+    margin-top: 170px !important;
+  }
+  .rgb h2 {
     font-size: 30px;
-  }
-  .bangla{
-    font-size:15px;
   }
 }</style>
 <body>
@@ -260,17 +326,19 @@ footer p{
     </div>
     <nav>
       <a href="#">Home</a>
-         <a href="#paragraph">Paragraph</a>
-        <a href="#com">Composition</a>
-        <a href="#app">Application</a>
+      <a href="https://wa.me/8801962670894?text=Hey%20Sani,%20I%20found%20an%20issue%20on%20the%20website!" target="_blank">Contact to Me</a>
+      <a href="#app">Application</a>
+      <a href="#paragraph">Paragraph</a>
       <a href="#dai">Dialogue</a>
+      <a href="#com">Composition</a>
       <a href="#email">Email</a>
-        <a href="https://wa.me/8801962670894?text=Hey%20Sani,%20I%20found%20an%20issue%20on%20the%20website!" target="_blank">Contact to Me</a>
     </nav>
+    <button id="toggle" onclick="toggleMode()">🌙 Dark</button> 
   </header>
   <section class="intro">
     <div class="rgb">
-        <h2>OUR CLASS 2K27.</h2>
+      <h2>OUR CLASS 2K27.</h2>
+    </div>
     </section>
   <section class="good-side" id="paragraph">
     <h2>Shortcut techniques for writing paragraphs</h2>
@@ -644,5 +712,17 @@ Your loving friend<br>
       </div>
     </div>
     <p style="text-align:center;">&copy; This site is Free to all Student</p>
+      </footer>
+    <script>function toggleMode() {
+    var element = document.body;
+    element.classList.toggle("dark-mode");
+    
+    var btn = document.getElementById("toggle");
+    if (element.classList.contains("dark-mode")) {
+      btn.innerHTML = "☀️ Light";
+    } else {
+      btn.innerHTML = "🌙 Dark";
+    }
+}</script>
 </body>
 </html>
